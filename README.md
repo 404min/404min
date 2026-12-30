@@ -105,6 +105,14 @@ Building an app that recommends places and activities based on users' individual
 </tr>
 </table>
 
+## 🐍 ADVENTURE MAP
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/404min/404min/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/404min/404min/output/snake.svg">
+  <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/404min/404min/output/snake.svg">
+</picture>
+
 ---
 
 <div align="center">
