@@ -12,7 +12,7 @@
 <td width="360" rowspan="6" align="center" valign="middle">
 <img width="140" src="https://github.com/user-attachments/assets/8e2e6cc5-0ee0-457c-918f-01712331b886" alt="Patrick" />
 <br>
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=3000&color=FF9EB5&center=true&vCenter=true&width=180&height=35&lines=404min&repeat=false" alt="404min" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&duration=1600&pause=1700&color=FF9EB5&center=true&vCenter=true&width=180&height=35&lines=404min&repeat=true" alt="404min" />
 <br>
 <img height="24" src="https://img.shields.io/badge/●_EXPLORING-238636?style=flat-square" alt="Exploring" />
 </td>
@@ -43,19 +43,22 @@
 
 <table width="100%">
 <tr>
-<td width="600" align="center" valign="top">
-<h3>⚔️ SKILL TREE</h3>
-<p><b>🌱 Languages Explored</b></p>
-<p><img height="48" src="https://skillicons.dev/icons?i=python,c&theme=dark" alt="Python and C" /></p>
-<p><b>🛠️ Development Tools</b></p>
-<p><img height="48" src="https://skillicons.dev/icons?i=github,vscode&theme=dark" alt="GitHub and VS Code" /></p>
+<th colspan="2" align="center">⚔️ SKILL TREE</th>
+<th width="560" align="center">🏆 ACHIEVEMENTS</th>
+</tr>
+<tr>
+<td width="320" align="center" valign="middle">
+<p><b>🌱 Languages</b></p>
+<img height="48" src="https://skillicons.dev/icons?i=python,c&theme=dark" alt="Python and C" />
 </td>
-<td width="600" align="center" valign="top">
-<h3>🏆 ACHIEVEMENTS</h3>
-<p><b>🥇 SQL Developer</b></p>
-<p><img height="32" src="https://img.shields.io/badge/SQLD-CERTIFIED-FFD700?style=for-the-badge" alt="SQLD Certified" /></p>
-<p>📅 December 2026</p>
-<p><b>🔓 Achievement Unlocked!</b></p>
+<td width="320" align="center" valign="middle">
+<p><b>🛠️ Tools</b></p>
+<img height="48" src="https://skillicons.dev/icons?i=github,vscode&theme=dark" alt="GitHub and VS Code" />
+</td>
+<td align="center" valign="middle">
+<b>🥇 SQL Developer</b><br>
+<img height="32" src="https://img.shields.io/badge/SQLD-CERTIFIED-FFD700?style=for-the-badge" alt="SQLD Certified" /><br>
+📅 December 2026
 </td>
 </tr>
 </table>
