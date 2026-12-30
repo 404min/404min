@@ -1,123 +1,155 @@
-<picture><source media="(min-width: 1px)" srcset="https://raw.githubusercontent.com/404min/404min/main/download.gif"><img width="1200" alt="404min Adventure" src="https://github.com/user-attachments/assets/1e2d8a24-27b5-4abe-8c25-c98fe0d842ff"></picture>
-
+<picture>
+  <source media="(min-width: 1px)" srcset="https://raw.githubusercontent.com/404min/404min/main/download.gif">
+  <img width="1200" alt="404min Adventure" src="https://github.com/user-attachments/assets/1e2d8a24-27b5-4abe-8c25-c98fe0d842ff">
+</picture>
 
 ## 🧑‍💻 PLAYER INFO
 
-<img align="right" width="180" src="https://github.com/user-attachments/assets/8e2e6cc5-0ee0-457c-918f-01712331b886" alt="Patrick" />
-
-| STATUS | INFORMATION |
-| :--- | :--- |
-| 🎮 Player | 404min |
-| 🎓 Major | Human AI Engineering |
-| 🏫 University | Sangmyung University |
-| 🌱 Languages Explored | Python, C, SQL |
-| ⚔️ Main Quest | K-Tour LX Content Marketing |
-| 📍 Region | South Korea |
-
-<br clear="both">
+<table width="100%">
+<tr>
+<td width="300"><b>🎮 Nickname</b></td>
+<td width="540">404min</td>
+<td width="360" rowspan="6" align="center" valign="middle">
+<img width="140" src="https://github.com/user-attachments/assets/8e2e6cc5-0ee0-457c-918f-01712331b886" alt="Patrick" />
+<br>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=3000&color=FF9EB5&center=true&vCenter=true&width=180&height=35&lines=404min&repeat=false" alt="404min" />
+<br>
+<img height="24" src="https://img.shields.io/badge/●_EXPLORING-238636?style=flat-square" alt="Exploring" />
+</td>
+</tr>
+<tr>
+<td><b>🎓 Major</b></td>
+<td>Human AI Engineering</td>
+</tr>
+<tr>
+<td><b>🏫 University</b></td>
+<td>Sangmyung University</td>
+</tr>
+<tr>
+<td><b>🌱 Languages</b></td>
+<td>Python, C, SQL</td>
+</tr>
+<tr>
+<td><b>⚔️ Current Quest</b></td>
+<td>K-Tour LX Content Marketing</td>
+</tr>
+<tr>
+<td><b>📍 Region</b></td>
+<td>South Korea</td>
+</tr>
+</table>
 
 ## 🎒 PLAYER PROGRESS
 
-<table>
+<table width="100%">
 <tr>
-<td width="500" align="center" valign="top">
-
-### ⚔️ SKILL TREE
-
-**🌱 Languages Explored**
-
-<img src="https://skillicons.dev/icons?i=python,c" alt="Python and C" />
-
-<br>
-<br>
-
-**🛠️ Development Tools**
-
-<img src="https://skillicons.dev/icons?i=github,vscode" alt="GitHub and VS Code" />
-
+<td width="600" align="center" valign="top">
+<h3>⚔️ SKILL TREE</h3>
+<p><b>🌱 Languages Explored</b></p>
+<p><img height="48" src="https://skillicons.dev/icons?i=python,c&theme=dark" alt="Python and C" /></p>
+<p><b>🛠️ Development Tools</b></p>
+<p><img height="48" src="https://skillicons.dev/icons?i=github,vscode&theme=dark" alt="GitHub and VS Code" /></p>
 </td>
-<td width="500" align="center" valign="top">
-
-### 🏆 ACHIEVEMENTS
-
-**🥇 SQL Developer**
-
-<br>
-
-<img src="https://img.shields.io/badge/SQLD-CERTIFIED-FFD700?style=for-the-badge" alt="SQLD Certified" />
-
-<br>
-<br>
-
-📅 Acquired in 2026
-
-🔓 Achievement Unlocked!
-
+<td width="600" align="center" valign="top">
+<h3>🏆 ACHIEVEMENTS</h3>
+<p><b>🥇 SQL Developer</b></p>
+<p><img height="32" src="https://img.shields.io/badge/SQLD-CERTIFIED-FFD700?style=for-the-badge" alt="SQLD Certified" /></p>
+<p>📅 December 2026</p>
+<p><b>🔓 Achievement Unlocked!</b></p>
 </td>
 </tr>
 </table>
 
 ## 📜 ACTIVE QUESTS
 
-<table>
+<table width="100%">
 <tr>
-<td width="500" valign="top">
+<td width="600" valign="top">
 
 ### 🎯 MAIN QUEST
 
 **K-Tour LX Content Marketing in Seoul**
 
-<img src="https://img.shields.io/badge/IN_PROGRESS-2EA44F?style=flat-square" alt="In Progress" />
+<img height="22" src="https://img.shields.io/badge/IN_PROGRESS-1F6FEB?style=flat-square" alt="In Progress" />
 
-<br>
-
-🏢 Hankyung.com
-
-👥 Team KATCH KATCH
-
+🏢 Hankyung.com<br>
+👥 Team KATCH KATCH<br>
 📅 2026.11.30 – 2027.02.25
 
----
-
-Creating travel content for international visitors, building a team webzine, and analyzing digital advertising performance.
+Creating travel content for international visitors and analyzing digital marketing performance.
 
 </td>
-<td width="500" valign="top">
+<td width="600" valign="top">
 
 ### ⚔️ SIDE QUEST
 
 **Plan.E**
 
-<img src="https://img.shields.io/badge/IN_PROGRESS-2EA44F?style=flat-square" alt="In Progress" />
+<img height="22" src="https://img.shields.io/badge/IN_PROGRESS-1F6FEB?style=flat-square" alt="In Progress" />
 
-<br>
-
-📱 Personalized Recommendation App
-
-👥 Team Project
-
+📱 Personalized Recommendation App<br>
+👥 Team Project<br>
 📅 2026.12 – Present
 
----
-
-Building an app that recommends places and activities based on users' individual preferences.
+Developing an app that recommends places and activities based on individual preferences.
 
 </td>
 </tr>
 </table>
 
-## 🐍 ADVENTURE MAP
+## 💾 SAVE POINT
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/404min/404min/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/404min/404min/output/snake.svg">
-  <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/404min/404min/output/snake.svg">
-</picture>
+<table width="100%">
+<tr>
+<th width="216" align="center">📅 DATE</th>
+<th width="684" align="left">🗺️ CHECKPOINT</th>
+<th width="300" align="center">STATUS</th>
+</tr>
+<tr>
+<td align="center">2024.03</td>
+<td>🎓 Entered Sangmyung University</td>
+<td align="center">
+<img height="23" src="https://img.shields.io/badge/CLEARED-238636?style=flat-square" alt="Cleared" />
+</td>
+</tr>
+<tr>
+<td align="center">2026.08</td>
+<td>🪖 Completed Military Service</td>
+<td align="center">
+<img height="23" src="https://img.shields.io/badge/CLEARED-238636?style=flat-square" alt="Cleared" />
+</td>
+</tr>
+<tr>
+<td align="center">2026.11</td>
+<td>🌏 K-Tour LX Content Marketing</td>
+<td align="center">
+<img height="23" src="https://img.shields.io/badge/IN_PROGRESS-1F6FEB?style=flat-square" alt="In Progress" />
+</td>
+</tr>
+<tr>
+<td align="center">2026.12</td>
+<td>🏆 Earned SQLD Certification</td>
+<td align="center">
+<img height="23" src="https://img.shields.io/badge/CLEARED-238636?style=flat-square" alt="Cleared" />
+</td>
+</tr>
+<tr>
+<td align="center">2027.03</td>
+<td>🔒 Return to University</td>
+<td align="center">
+<img height="23" src="https://img.shields.io/badge/LOCKED-484F58?style=flat-square" alt="Locked" />
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=650&height=60&lines=Adventure+in+Progress...;Learning+and+Leveling+Up...;Every+Commit+Gives+Me+XP!;The+Journey+Has+Just+Begun." alt="Adventure in Progress" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=2500&pause=2000&color=FFD700&center=true&vCenter=true&width=650&height=50&lines=Game+Saved+Successfully!;Every+Commit+Gives+Me+XP!;The+Adventure+Continues..." alt="Game Saved" />
+
+<br>
+
+<img height="25" src="https://img.shields.io/badge/✦_TO_BE_CONTINUED_✦-161B22?style=for-the-badge" alt="To Be Continued" />
 
 </div>
