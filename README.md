@@ -1,4 +1,5 @@
-<img width="100%" alt="404min Adventure" src="https://github.com/user-attachments/assets/1e2d8a24-27b5-4abe-8c25-c98fe0d842ff" />
+<picture><source media="(min-width: 1px)" srcset="https://raw.githubusercontent.com/404min/404min/main/download.gif"><img width="1200" alt="404min Adventure" src="https://github.com/user-attachments/assets/1e2d8a24-27b5-4abe-8c25-c98fe0d842ff"></picture>
+
 
 ## 🧑‍💻 PLAYER INFO
 
